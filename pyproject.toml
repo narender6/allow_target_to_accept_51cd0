@@ -1,0 +1,10 @@
+[build-system]
+requires=['setuptools']
+build-backend='setuptools.build_meta'
+[project]
+name='allow_target_to_accept_51cd0'
+version='0.1.0'
+py-modules=['allow_target_to_accept_51cd0']
+dependencies=[]
+[tool.setuptools]
+py-modules=['allow_target_to_accept_51cd0']
